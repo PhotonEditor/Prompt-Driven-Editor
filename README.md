@@ -11,3 +11,12 @@ https://memories.ai/research/agentic-video-editing
 
 - [We Let Pro Filmmakers Try the World’s First Agentic Video Editor - Ponder](https://youtu.be/QknanjUyaHc)
 - [The New Agentic AI Workflow Feels Too Powerful](https://youtu.be/JKoqU244e5Q)
+
+https://www.google.com/search?q=agentic+video+editing
+
+https://share.google/aimode/oVG5bcU95ICmH7RqU
+
+https://a16z.com/its-time-for-agentic-video-editing/
+
+https://youtu.be/jpp8f2LOMmY
+
